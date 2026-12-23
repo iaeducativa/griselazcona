@@ -100,7 +100,7 @@
     }
   </style>
 </head>
-<body class="antialiased selection:bg-[#31b0c8]/30 selection:text-[#0f587b]">
+<body class="antialiased overflow-x-hidden selection:bg-[#31b0c8]/30 selection:text-[#0f587b]">
 
   <!-- STICKY HEADER / MENU PEGAJOSO -->
   <header class="sticky-nav-wrapper sticky top-0 z-50 bg-[#135b7d]/95 backdrop-blur-md border-b-4 border-[#31b0c8] shadow-md">
@@ -125,7 +125,7 @@
           <a href="#paso-a-paso" data-go-page="paso-a-paso" class="flex items-center gap-2 bg-[#0f587b] border border-[#31b0c8]/60 rounded-full px-3 py-1.5 text-white hover:border-[#df8c37] transition" title="Ver avance del checklist">
             <span class="hidden sm:inline text-xs font-medium text-[#d4f1f7]">Avance</span>
             <span id="nav-progress-pct" class="text-xs font-extrabold text-[#df8c37]">0%</span>
-            <span class="w-12 sm:w-16 h-2 bg-white/20 rounded-full overflow-hidden hidden xs:inline-block">
+            <span class="w-12 sm:w-16 h-2 bg-white/20 rounded-full overflow-hidden hidden sm:inline-block">
               <span id="nav-progress-bar" class="block h-full bg-[#31b0c8] rounded-full transition-all duration-300" style="width: 0%"></span>
             </span>
           </a>
@@ -177,8 +177,12 @@
               Ir al paso a paso y checklist
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
             </a>
+            <a href="https://docs.google.com/document/d/1y6RiEYfiTokYSWND2uY0Q5CRnxaEc_XH/edit?usp=sharing&ouid=115306819644942456195&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-[#31b0c8] hover:bg-[#2799af] text-[#0b394f] font-extrabold text-sm px-5 py-3 rounded-xl shadow-md transition">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              Esqueleto TFI (Word)
+            </a>
             <a href="#modulos" data-go-page="modulos" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm px-5 py-3 rounded-xl transition">
-              Ver resumen de tus 4 módulos
+              Ver tus 4 módulos
             </a>
           </div>
         </div>
@@ -310,6 +314,26 @@
         <span class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-[#2285a2] group-hover:text-[#df8c37] transition">
           Abrir página →
         </span>
+      </a>
+    </div>
+
+    <!-- Banner destacado para descargar el esqueleto en Word -->
+    <div class="mt-6 bg-gradient-to-r from-[#135b7d] to-[#2285a2] rounded-2xl p-5 sm:p-6 shadow-md text-white flex flex-col md:flex-row md:items-center justify-between gap-4 border border-[#31b0c8]/40">
+      <div class="flex items-start gap-3.5">
+        <div class="w-11 h-11 rounded-xl bg-[#df8c37] text-white flex items-center justify-center shrink-0 shadow-sm">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+        </div>
+        <div>
+          <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#31b0c8]">Plantilla lista para editar</span>
+          <h3 class="text-lg font-extrabold leading-snug">Esqueleto oficial de tu TFI en Word</h3>
+          <p class="text-sm text-[#e4f3f7] mt-0.5 leading-relaxed">
+            Incluye formato A4 EsDU (Arial 11, márgenes 4/2,5 cm), <strong>Tabla de Contenido automática</strong> y recuadros de síntesis en cada sección para que escribas directamente encima.
+          </p>
+        </div>
+      </div>
+      <a href="https://docs.google.com/document/d/1y6RiEYfiTokYSWND2uY0Q5CRnxaEc_XH/edit?usp=sharing&ouid=115306819644942456195&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center gap-2 bg-[#df8c37] hover:bg-[#c97826] text-white font-extrabold text-sm px-5 py-3 rounded-xl shadow-md transition text-center sm:whitespace-nowrap">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+        Abrir y descargar esqueleto
       </a>
     </div>
   </div>
@@ -530,7 +554,7 @@
             <span class="w-2.5 h-2.5 rounded-full bg-[#31b0c8]"></span>
             Formato y presentación (Aspectos formales)
           </h3>
-          <div class="grid grid-cols-2 gap-3 text-sm">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
             <div class="bg-[#f4f8fa] rounded-xl p-3">
               <p class="text-[11px] font-bold uppercase text-slate-500">Hoja y fuente</p>
               <p class="font-semibold text-slate-800 mt-0.5">A4 · Arial 11 pt (o similar)</p>
@@ -631,7 +655,7 @@
         </div>
       </div>
 
-    <div class="page-pager mt-10 pt-6 border-t border-slate-200 flex items-center justify-between gap-3"><button type="button" data-go-page="inicio" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white border border-slate-200 text-[#135b7d] hover:border-[#31b0c8] hover:bg-[#edf6f9] transition"><span>←</span><span><span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold text-left">Anterior</span>Inicio</span></button><button type="button" data-go-page="modulos" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-[#135b7d] text-white hover:bg-[#0f587b] shadow-sm transition ml-auto"><span class="text-right"><span class="block text-[10px] uppercase tracking-wider text-[#31b0c8] font-bold">Siguiente</span>Tus 4 Módulos</span><span>→</span></button></div>
+    <div class="page-pager mt-10 pt-6 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3"><button type="button" data-go-page="inicio" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white border border-slate-200 text-[#135b7d] hover:border-[#31b0c8] hover:bg-[#edf6f9] transition"><span>←</span><span><span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold text-left">Anterior</span>Inicio</span></button><button type="button" data-go-page="modulos" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-[#135b7d] text-white hover:bg-[#0f587b] shadow-sm transition ml-auto"><span class="text-right"><span class="block text-[10px] uppercase tracking-wider text-[#31b0c8] font-bold">Siguiente</span>Tus 4 Módulos</span><span>→</span></button></div>
     </section>
 
     <!-- PÁGINA 2: DIAGNÓSTICO DE TUS 4 MÓDULOS -->
@@ -833,7 +857,7 @@
         </div>
       </div>
 
-    <div class="page-pager mt-10 pt-6 border-t border-slate-200 flex items-center justify-between gap-3"><button type="button" data-go-page="que-es" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white border border-slate-200 text-[#135b7d] hover:border-[#31b0c8] hover:bg-[#edf6f9] transition"><span>←</span><span><span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold text-left">Anterior</span>El TFI 2026</span></button><button type="button" data-go-page="paso-a-paso" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-[#135b7d] text-white hover:bg-[#0f587b] shadow-sm transition ml-auto"><span class="text-right"><span class="block text-[10px] uppercase tracking-wider text-[#31b0c8] font-bold">Siguiente</span>Paso a Paso</span><span>→</span></button></div>
+    <div class="page-pager mt-10 pt-6 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3"><button type="button" data-go-page="que-es" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white border border-slate-200 text-[#135b7d] hover:border-[#31b0c8] hover:bg-[#edf6f9] transition"><span>←</span><span><span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold text-left">Anterior</span>El TFI 2026</span></button><button type="button" data-go-page="paso-a-paso" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-[#135b7d] text-white hover:bg-[#0f587b] shadow-sm transition ml-auto"><span class="text-right"><span class="block text-[10px] uppercase tracking-wider text-[#31b0c8] font-bold">Siguiente</span>Paso a Paso</span><span>→</span></button></div>
     </section>
 
     <!-- PÁGINA 3: PASO A PASO Y CHECKLIST INTERACTIVO -->
@@ -847,7 +871,11 @@
           </p>
         </div>
 
-        <div class="flex items-center gap-2 no-print">
+        <div class="flex flex-wrap items-center gap-2 no-print">
+          <a href="https://docs.google.com/document/d/1y6RiEYfiTokYSWND2uY0Q5CRnxaEc_XH/edit?usp=sharing&ouid=115306819644942456195&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-[#df8c37] hover:bg-[#c97826] px-3.5 py-2 rounded-lg shadow-sm transition">
+            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            Descargar esqueleto (Word)
+          </a>
           <button type="button" id="reset-progress-btn" class="text-xs font-semibold text-slate-600 hover:text-rose-700 bg-white border border-slate-200 hover:border-rose-300 px-3 py-2 rounded-lg transition">
             Reiniciar checks
           </button>
@@ -1076,7 +1104,7 @@
         </article>
       </div>
 
-    <div class="page-pager mt-10 pt-6 border-t border-slate-200 flex items-center justify-between gap-3"><button type="button" data-go-page="modulos" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white border border-slate-200 text-[#135b7d] hover:border-[#31b0c8] hover:bg-[#edf6f9] transition"><span>←</span><span><span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold text-left">Anterior</span>Tus 4 Módulos</span></button><button type="button" data-go-page="ejemplos" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-[#135b7d] text-white hover:bg-[#0f587b] shadow-sm transition ml-auto"><span class="text-right"><span class="block text-[10px] uppercase tracking-wider text-[#31b0c8] font-bold">Siguiente</span>Banco de Ejemplos</span><span>→</span></button></div>
+    <div class="page-pager mt-10 pt-6 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3"><button type="button" data-go-page="modulos" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white border border-slate-200 text-[#135b7d] hover:border-[#31b0c8] hover:bg-[#edf6f9] transition"><span>←</span><span><span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold text-left">Anterior</span>Tus 4 Módulos</span></button><button type="button" data-go-page="ejemplos" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-[#135b7d] text-white hover:bg-[#0f587b] shadow-sm transition ml-auto"><span class="text-right"><span class="block text-[10px] uppercase tracking-wider text-[#31b0c8] font-bold">Siguiente</span>Banco de Ejemplos</span><span>→</span></button></div>
     </section>
 
     <!-- PÁGINA 4: BANCO DE EJEMPLOS ADAPTADOS -->
@@ -1218,7 +1246,7 @@
         </div>
       </div>
 
-    <div class="page-pager mt-10 pt-6 border-t border-slate-200 flex items-center justify-between gap-3"><button type="button" data-go-page="paso-a-paso" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white border border-slate-200 text-[#135b7d] hover:border-[#31b0c8] hover:bg-[#edf6f9] transition"><span>←</span><span><span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold text-left">Anterior</span>Paso a Paso</span></button><button type="button" data-go-page="inicio" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-[#df8c37] text-white hover:bg-[#c97826] shadow-sm transition ml-auto"><span>Volver al Inicio</span><span>↺</span></button></div>
+    <div class="page-pager mt-10 pt-6 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3"><button type="button" data-go-page="paso-a-paso" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-white border border-slate-200 text-[#135b7d] hover:border-[#31b0c8] hover:bg-[#edf6f9] transition"><span>←</span><span><span class="block text-[10px] uppercase tracking-wider text-slate-400 font-bold text-left">Anterior</span>Paso a Paso</span></button><button type="button" data-go-page="inicio" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold bg-[#df8c37] text-white hover:bg-[#c97826] shadow-sm transition ml-auto"><span>Volver al Inicio</span><span>↺</span></button></div>
     </section>
 
   </main>
